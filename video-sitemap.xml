@@ -4,6 +4,13 @@
   <url>
     <loc>https://cerlus.github.io/mancalero-press-media-hub/</loc>
     <video:video>
+      <video:thumbnail_loc>https://cerlus.github.io/mancalero-press-media-hub/assets/dlc/table-tournament/trailers/mancalero-table-tournament-trailer-poster.jpg</video:thumbnail_loc>
+      <video:title>Mancalero - Table Tournament Official Trailer</video:title>
+      <video:description>Official trailer for Mancalero - Table Tournament, the online multiplayer DLC for 2 to 8 players, launching December 3, 2026 on Steam.</video:description>
+      <video:content_loc>https://cerlus.github.io/mancalero-press-media-hub/assets/dlc/table-tournament/trailers/mancalero-table-tournament-trailer.mp4</video:content_loc>
+      <video:duration>60</video:duration>
+    </video:video>
+    <video:video>
       <video:thumbnail_loc>https://cerlus.github.io/mancalero-press-media-hub/assets/trailers/mancalero-launch-trailer-poster.jpg</video:thumbnail_loc>
       <video:title>Mancalero Launch Trailer</video:title>
       <video:description>The official launch trailer for Mancalero, a roguelike deckbuilder inspired by Mancala, out November 4, 2026 on Steam.</video:description>
