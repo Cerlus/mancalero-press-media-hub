@@ -4,7 +4,7 @@
 
 - Title: Mancalero
 - Developer: ArchiusDev
-- Developer profile: Ghanaian-Canadian solo indie developer
+- Developer profile: Solo indie developer from Canada
 - Genre: Roguelike deckbuilder, strategy, board game
 - Platform: Windows, macOS, and Linux via Steam
 - Playtest: Completed August 7–16, 2026; no key required
@@ -41,7 +41,7 @@ Mancalero is a roguelike deckbuilder inspired by Mancala. Build a pouch filled w
 
 ## Developer bio
 
-ArchiusDev is a Ghanaian-Canadian solo indie developer creating thoughtful strategy games that blend timeless mechanics with modern design. Mancalero is the studio's first commercial game, reimagining Mancala as a tactile roguelike deckbuilder.
+ArchiusDev is a solo indie developer from Canada creating thoughtful strategy games that blend timeless mechanics with modern design. Mancalero is the studio's first commercial game, reimagining Mancala as a tactile roguelike deckbuilder.
 
 ## FAQ answers
 
@@ -71,7 +71,7 @@ Mancalero turns Mancala into a roguelike combo engine: build a pouch of special 
 
 ## Showcase submission paragraph
 
-Mancalero is a Ghanaian-Canadian solo developer's reimagining of Mancala as a modern roguelike deckbuilder. It combines a timeless board-game foundation with special marble synergies, evolving boards, rule-changing bosses, and tactile paper-pixel presentation. The public Playtest ran August 7–16, the free public demo is live now, Mancalero is registered for October's Steam Next Fest, and the full release is tentatively targeted for November 4, 2026. A substantial v1.02 update is in development with further balance, polish, and quality-of-life updates.
+Mancalero is a Canadian solo developer's reimagining of Mancala as a modern roguelike deckbuilder. It combines a timeless board-game foundation with special marble synergies, evolving boards, rule-changing bosses, and tactile paper-pixel presentation. The public Playtest ran August 7–16, the free public demo is live now, Mancalero is registered for October's Steam Next Fest, and the full release is tentatively targeted for November 4, 2026. A substantial v1.02 update is in development with further balance, polish, and quality-of-life updates.
 
 
 ## Showcase applications
