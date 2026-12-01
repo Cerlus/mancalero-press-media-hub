@@ -27,4 +27,4 @@ Please do not redistribute keys or game files.
 Press hub: https://cerlus.github.io/mancalero-press-media-hub/
 Steam: https://store.steampowered.com/app/4811700/Mancalero/?utm_source=press_kit&utm_medium=owned_web&utm_campaign=launch_nov_2026&utm_content=steam_cta
 Contact: press@archiusdev.com
-Linktree: https://linktr.ee/archiusdev
+Website: https://archiusdev.com
