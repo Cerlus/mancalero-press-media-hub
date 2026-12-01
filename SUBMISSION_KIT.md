@@ -18,7 +18,7 @@
 - Discord: https://discord.gg/aWSUUYeFTD
 - Bilibili: https://space.bilibili.com/3707052637554989
 - TikTok: https://www.tiktok.com/@archiusgamedev
-- Linktree: https://linktr.ee/archiusdev
+- Website: https://archiusdev.com
 - Press contact: needle-blares.0m@icloud.com
 
 ## Short pitches

@@ -55,4 +55,4 @@ clips/         Four short gameplay clips (1280 x 720, 5 to 11 seconds)
 
 Mancalero press kit: https://cerlus.github.io/mancalero-press-media-hub/#table-tournament
 Contact: needle-blares.0m@icloud.com
-Linktree: https://linktr.ee/archiusdev
+Website: https://archiusdev.com
