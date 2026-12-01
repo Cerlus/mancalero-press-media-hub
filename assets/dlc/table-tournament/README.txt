@@ -54,5 +54,5 @@ trailers/      Official trailer (60 seconds, 1920 x 1080) and poster
 clips/         Four short gameplay clips (1280 x 720, 5 to 11 seconds)
 
 Mancalero press kit: https://cerlus.github.io/mancalero-press-media-hub/#table-tournament
-Contact: needle-blares.0m@icloud.com
+Contact: press@archiusdev.com
 Website: https://archiusdev.com

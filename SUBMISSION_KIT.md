@@ -19,7 +19,7 @@
 - Bilibili: https://space.bilibili.com/3707052637554989
 - TikTok: https://www.tiktok.com/@archiusgamedev
 - Website: https://archiusdev.com
-- Press contact: needle-blares.0m@icloud.com
+- Press contact: press@archiusdev.com
 
 ## Short pitches
 
