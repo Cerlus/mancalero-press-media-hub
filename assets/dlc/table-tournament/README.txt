@@ -12,7 +12,6 @@ Announced: November 12, 2026
 Release: December 3, 2026 (out now)
 Steam: https://store.steampowered.com/app/5571030/Mancalero_Table_Tournament/
 Launch trailer: https://youtu.be/FzfP2STFB5c
-Announcement trailer: https://youtu.be/SIYZEI2bLi8
 
 SHORT DESCRIPTION
 
@@ -55,7 +54,7 @@ WHAT'S IN THIS KIT
 
 branding/      Key art (1920 x 1080) and Steam capsules
 screenshots/   Six 1920 x 1080 screenshots from v1.04 (8-player tournament)
-trailers/      Launch trailer (78 seconds, 1080p60) and announcement trailer (60 seconds, 1920 x 1080), with posters
+trailers/      Launch trailer (78 seconds, 1080p60) and poster
 clips/         Four short gameplay clips (1280 x 720, 5 to 11 seconds), captured on v1.04
 
 Mancalero press kit: https://archiusdev.com/mancalero-press-media-hub/#table-tournament
