@@ -217,3 +217,21 @@ h3,.submission-card-body h3,.submission-notes h3{font-size:19px;line-height:1.3}
 .lede{font-size:19px}
 .wordmark{font-family:var(--pixel);font-size:11px;letter-spacing:.5px}
 @media(max-width:800px){.site-header nav{font-size:13px!important;gap:12px}}
+
+/* Dark navy theme (2026-12-04, per ArchiusDev: no beige, no white). Variables flip to light text on navy; the few
+   places that used --ink as a dark backdrop are pinned to a deeper navy so media still sits on dark. */
+:root{--paper:#121a31;--paper-2:#1a2443;--ink:#eef1f8;--muted:#a4acc4;--line:rgba(238,241,248,.14);--shadow:0 16px 40px rgba(0,0,0,.35);--deep:#0b1124;--cream:#eef1f8}
+html,body{background:var(--paper)}
+.contact-grid{background:var(--deep);color:var(--ink);border-color:rgba(238,241,248,.25)}
+.media-trailer-poster,.media-thumb,.steam-capsule-preview{background:var(--deep);color:var(--ink)}
+.media-thumb span{color:#121a31}
+.marble-thumb img,.media-gallery-steam .media-thumb img{background:#222d52}
+.marble-carousel-control{background:var(--paper-2);color:var(--ink)}
+code{background:rgba(238,241,248,.1)}
+h1 em,.lede em{color:#e8906f}
+a.text-link,.media-meta a,.download-row b,.outnow-link{color:#f0a07f}
+.download-row{border-color:var(--line)}
+.download-row:hover{background:rgba(238,241,248,.05)}
+.button:not(.button-primary){color:var(--ink);border-color:rgba(238,241,248,.35)}
+.section-tinted{background:rgba(238,241,248,.04)}
+.lede,.section-heading p,.pitch-card p,.feature-card p,.media-gallery-heading p{color:#c9cfdf}
