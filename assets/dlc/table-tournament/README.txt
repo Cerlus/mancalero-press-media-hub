@@ -54,9 +54,9 @@ The DLC launched alongside a free Mancalero update: Quick Table for a fast campa
 WHAT'S IN THIS KIT
 
 branding/      Key art (1920 x 1080) and Steam capsules
-screenshots/   Six 1920 x 1080 screenshots (the Steam page set)
+screenshots/   Six 1920 x 1080 screenshots from v1.04 (8-player tournament)
 trailers/      Launch trailer (78 seconds, 1080p60) and announcement trailer (60 seconds, 1920 x 1080), with posters
-clips/         Four short gameplay clips (1280 x 720, 5 to 11 seconds)
+clips/         Four short gameplay clips (1280 x 720, 5 to 11 seconds), captured on v1.04
 
 Mancalero press kit: https://archiusdev.com/mancalero-press-media-hub/#table-tournament
 Contact: press@archiusdev.com
