@@ -9,9 +9,10 @@ Platform: Steam (Windows, macOS, Linux)
 Type: DLC, requires the base game Mancalero
 Players: 2 to 8, online
 Announced: November 12, 2026
-Release: December 3, 2026, 10 AM PT
+Release: December 3, 2026 (out now)
 Steam: https://store.steampowered.com/app/5571030/Mancalero_Table_Tournament/
-Trailer: https://youtu.be/SIYZEI2bLi8
+Launch trailer: https://youtu.be/FzfP2STFB5c
+Announcement trailer: https://youtu.be/SIYZEI2bLi8
 
 SHORT DESCRIPTION
 
@@ -44,15 +45,19 @@ Owners also get six new Blessings in regular runs:
 - Grudge: grow stronger from what your opponent takes from you.
 - One secret Blessing to find for yourself.
 
-Also coming with the DLC: new marble designs and a brand new soundtrack. The DLC includes 11 new achievements.
+Also in the DLC: new marble designs and a brand new soundtrack by MeloEclipse. The DLC includes 11 new achievements.
+
+FREE UPDATE FOR EVERYONE
+
+The DLC launched alongside a free Mancalero update: Quick Table for a fast campaign, new visuals and menus, an assist mode and a clearer tutorial.
 
 WHAT'S IN THIS KIT
 
 branding/      Key art (1920 x 1080) and Steam capsules
 screenshots/   Six 1920 x 1080 screenshots (the Steam page set)
-trailers/      Official trailer (60 seconds, 1920 x 1080) and poster
+trailers/      Launch trailer (78 seconds, 1080p60) and announcement trailer (60 seconds, 1920 x 1080), with posters
 clips/         Four short gameplay clips (1280 x 720, 5 to 11 seconds)
 
-Mancalero press kit: https://cerlus.github.io/mancalero-press-media-hub/#table-tournament
+Mancalero press kit: https://archiusdev.com/mancalero-press-media-hub/#table-tournament
 Contact: press@archiusdev.com
 Website: https://archiusdev.com
