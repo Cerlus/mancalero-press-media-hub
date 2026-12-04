@@ -7,7 +7,7 @@ IN THIS ZIP
 
 - Launch trailer: assets/trailers/mancalero-launch-trailer-november-2026.mp4 (1:25, 1920 × 1080, 60 fps)
   Cover art: assets/trailers/mancalero-launch-trailer-cover-red-1920.jpg and -cover-purple-1920.jpg
-- Screenshots: assets/screenshots/launch/ (10 PNGs, 1920 × 1080, launch build, in story order)
+- Screenshots: assets/screenshots/launch/ (12 PNGs, 1920 × 1080, v1.04, in story order)
 - Key art: assets/branding/mancalero-key-art-1920x1080.png (official, no border outline)
 - Steam capsule suite at native sizes: assets/branding/steam/
 - OUT NOW capsule variants, red and purple: assets/branding/out-now/
