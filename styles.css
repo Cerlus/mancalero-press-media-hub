@@ -235,3 +235,32 @@ a.text-link,.media-meta a,.download-row b,.outnow-link{color:#f0a07f}
 .button:not(.button-primary){color:var(--ink);border-color:rgba(238,241,248,.35)}
 .section-tinted{background:rgba(238,241,248,.04)}
 .lede,.section-heading p,.pitch-card p,.feature-card p,.media-gallery-heading p{color:#c9cfdf}
+
+/* One accent (Dec 2026): Mancalero uses the ArchiusDev studio teal everywhere, matching archiusdev.com.
+   The old coral / sage / periwinkle / gold accents and the multi-coloured card stripes all fold into it. */
+:root{--accent:#3ecfb2;--accent-hover:#6fe0c9;--accent-ink:#06201b;--coral:var(--accent);--teal:var(--accent);--blue:var(--accent)}
+.hero h1 em,h1 em{color:var(--accent)}
+.button-primary,a.button.button-primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.button-primary:hover,a.button.button-primary:hover{background:var(--accent-hover);border-color:var(--accent-hover)}
+.text-link,.outnow-link,a.text-link,small a,figcaption a,.media-meta a,.media-meta-links a,dd a,strong a{color:var(--accent)}
+small,.media-gif-meta small,.earlier-list small,.download-row b{color:var(--accent)}
+.status-dot{background:var(--accent)}
+.pitch-card,.pitch-card-wide{background:linear-gradient(160deg,rgba(62,207,178,.16),rgba(62,207,178,.05) 55%),var(--paper-2);border:1px solid rgba(62,207,178,.38)!important;border-top:4px solid var(--accent)!important;border-radius:6px}
+.pitch-card>span{display:inline-block;padding:3px 10px;border-radius:999px;background:var(--accent);color:var(--accent-ink)}
+.pitch-card p{color:var(--ink)}
+.feature-card{border-top-color:var(--accent)!important}
+.media-capsule-note,.timeline{border-left-color:var(--line)}
+.mini-demo-note{border-left:0;background:rgba(255,255,255,.05);color:var(--muted)!important}
+.itch-card-action{background:var(--accent);color:var(--accent-ink)}
+.contact-grid{box-shadow:8px 8px 0 var(--accent)}
+.steam-screenshot-scroller{scrollbar-color:var(--accent) rgba(255,255,255,.08)}
+:focus-visible{outline-color:var(--accent)}
+
+/* Phones: every link and button gets a 44px tap target without changing the look. */
+@media (max-width:800px){
+  .site-header nav a,.wordmark,.media-meta a,.media-meta-links a,figcaption a,.site-footer a,div>a.text-link{display:inline-flex;align-items:center;min-height:44px}
+  small a,dd a,strong a,.mini-demo-note a{padding-block:14px}
+  small a{padding:15px 11px;margin-inline:-6px}
+  .site-header nav a{min-width:44px;justify-content:center}
+  .marble-carousel-control{width:48px;height:48px}
+}
