@@ -11,8 +11,7 @@
 - Public demo: Live since September 15, 2026
 - Steam Next Fest: took part, October 19–26, 2026, with the v1.02 demo
 - Full release: November 4, 2026 on Steam
-- Launch trailer: https://cerlus.github.io/mancalero-press-media-hub/assets/trailers/mancalero-launch-trailer-november-2026.mp4
-- Price target: $12.99 USD; 10% launch sale planned
+- Launch trailer: https://archiusdev.com/mancalero-press-media-hub/assets/trailers/mancalero-launch-trailer-november-2026.mp4
 - Steam: https://store.steampowered.com/app/4811700/Mancalero/?utm_source=press_kit&utm_medium=owned_web&utm_campaign=launch_nov_2026&utm_content=steam_cta
 - OST: https://youtu.be/9H9Xf3YLuuQ?si=cAwMLArpoiDHiaRB
 - Discord: https://discord.gg/aWSUUYeFTD
@@ -71,15 +70,7 @@ Mancalero turns Mancala into a roguelike combo engine: build a pouch of special 
 
 ## Showcase submission paragraph
 
-Mancalero is a Canadian solo developer's reimagining of Mancala as a modern roguelike deckbuilder. It combines a timeless board-game foundation with special marble synergies, evolving boards, rule-changing bosses, and tactile paper-pixel presentation. The public Playtest ran August 7–16, the free public demo is live now, Mancalero is registered for October's Steam Next Fest, and the full release is tentatively targeted for November 4, 2026. A substantial v1.02 update is in development with further balance, polish, and quality-of-life updates.
-
-
-## Showcase applications
-
-- **BGM Game Expo Winter 2026** — submitted August 20, 2026 through the ExplicitoryEmail Gmail / ArchiusDev YouTube account; awaiting selection. Banner: https://bgmexpo.com/files/banner.jpg
-- **Games Without AI Showcase** — not selected for the official Valve Steam event, but DevLand Marketing confirmed promotional sharing on September 12, 2026 through social posts, press kits, and private keys to press/influencers. Do not describe Mancalero as an official Valve event participant. Application: https://devlandmarketing.com/games-without-ai-showcase
-- **Game*Spark** — submitted September 7, 2026 through the official IID release-submission form; monitor for a reply: https://www.iid.co.jp/contact/media_contact.html?recipient=gamespark
-- **IGF 2027** — waiver-first watchlist item; no application submitted. Submission information: https://igf.com/submission-info/
+Mancalero is a Canadian solo developer's reimagining of Mancala as a modern roguelike deckbuilder. It combines a timeless board-game foundation with special marble synergies, evolving boards, rule-changing bosses, and tactile paper-pixel presentation. Mancalero is out now on Steam, with a free demo and regular updates since its November 4, 2026 launch.
 
 ## Current media
 
@@ -92,4 +83,4 @@ Mancalero is a Canadian solo developer's reimagining of Mancala as a modern rogu
 - Eight gameplay loops: `assets/loops/` (MP4) and `assets/gifs/` (GIF)
 - OUT NOW capsule art, red and purple: `assets/branding/out-now/`
 - Selected marble reference gallery: `assets/marbles/` (the demo includes a subset)
-- Updated public media hub: https://cerlus.github.io/mancalero-press-media-hub/
+- Updated public media hub: https://archiusdev.com/mancalero-press-media-hub/

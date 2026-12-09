@@ -35,6 +35,9 @@ jobs:
           rm -f assets/dlc/table-tournament/mancalero-table-tournament-press-kit.zip
           zip -r -q assets/dlc/table-tournament/mancalero-table-tournament-press-kit.zip assets/dlc/table-tournament
 
+      - name: Keep repo notes off the live site
+        run: rm -rf README.md .github
+
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
